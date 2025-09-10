@@ -1,0 +1,155 @@
+// Custom variables
+$primary: #2c3e50;
+$secondary: #e74c3c;
+$light: #ecf0f1;
+$dark: #2c3e50;
+$font-family-sans-serif: 'Poppins', sans-serif;
+
+// Import Bootstrap
+@import '~bootstrap/scss/bootstrap';
+
+// Custom styles
+body {
+  font-family: $font-family-sans-serif;
+  overflow-x: hidden;
+}
+
+// Curvy card styles
+.curvy-card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: none;
+  
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-img-top {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: 220px;
+    object-fit: cover;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  .price-tag {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: $secondary;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+}
+
+// Hero section
+.hero-section {
+  height: 90vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: white;
+  
+  .hero-content {
+    max-width: 600px;
+    
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+    
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+  }
+}
+
+// Section titles
+.section-title {
+  position: relative;
+  margin-bottom: 3rem;
+  
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: $secondary;
+  }
+}
+
+// Custom button
+.btn-custom {
+  background: $secondary;
+  color: white;
+  border-radius: 50px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: darken($secondary, 10%);
+    color: white;
+    transform: translateY(-3px);
+  }
+}
+
+// Property features
+.property-feature {
+  i {
+    color: $secondary;
+    margin-right: 8px;
+  }
+}
+
+// Testimonial cards
+.testimonial-card {
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  }
+  
+  .testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid $secondary;
+  }
+}
+
+// Contact form
+.contact-form {
+  .form-control {
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    
+    &:focus {
+      box-shadow: none;
+      border-color: $secondary;
+    }
+  }
+}
